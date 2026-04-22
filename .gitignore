@@ -1,0 +1,19 @@
+# Python environments
+.venv/
+env/
+__pycache__/
+*.pyc
+
+# Node modules
+frontend/node_modules/
+frontend/dist/
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+
+# IMPORTANT: We are INTENTIONALLY NOT ignoring the backend/data and backend/ml/artefacts directories
+# because Render needs the simulated database and ML model files to run the API.
