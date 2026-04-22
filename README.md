@@ -5,7 +5,7 @@
 > **A portfolio project demonstrating end-to-end AI Product Management and Full-Stack Engineering capabilities.** 
 > Built by an AI PM who understands that a model is only as valuable as the business action it drives.
 
-🌐 **Live Demo:** [https://churn-sense.vercel.app](https://churn-sense.vercel.app)
+🌐 **Live Demo:** [https://churn-sense.vercel.app](https://churn-sense.vercel.app) *(Populated with a synthetic dataset of 2,000 EdTech users)*
 
 ---
 
