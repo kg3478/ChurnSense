@@ -5,6 +5,8 @@
 > **A portfolio project demonstrating end-to-end AI Product Management and Full-Stack Engineering capabilities.** 
 > Built by an AI PM who understands that a model is only as valuable as the business action it drives.
 
+🌐 **Live Demo:** [https://churn-sense.vercel.app](https://churn-sense.vercel.app)
+
 ---
 
 ## 🧠 The PM Perspective: Why I Built This
